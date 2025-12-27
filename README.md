@@ -3,7 +3,7 @@
 A production-style FastAPI service for ingesting WhatsApp-like messages, built with 12-factor principles, Docker, and SQLite.
 
 ## Setup Used
-VSCode + Coding Assistant (Gemini/Copilot) were used to scaffold the project, write boilerplate, and ensuring best practices (async/await, pydantic v2, sqlalchemy 2.0).
+VSCode + occasional ChatGPT prompts were used to scaffold the project, write boilerplate, and ensuring best practices (async/await, pydantic v2, sqlalchemy 2.0).
 
 ## How to Run
 
